@@ -10,3 +10,16 @@
 {"ticket_text": "I'd like to switch from monthly billing to annual, is that something I can do myself?", "expected_label": "billing"}
 {"ticket_text": "I can't log in anymore and I also noticed a strange charge on my card from last week.", "expected_label": "account", "note": "deliberately ambiguous: also plausibly billing (mentions a charge); labeled account since the login failure is the primary, actionable complaint"}
 {"ticket_text": "The app won't let me change my email and keeps showing an error message.", "expected_label": "account", "note": "deliberately ambiguous: also plausibly bug (an error message); labeled account since the underlying intent is an account settings change"}
+{"ticket_text": "I upgraded my plan last week but I'm still being charged at the old rate.", "expected_label": "billing"}
+{"ticket_text": "The dashboard shows a completely blank screen since the update yesterday.", "expected_label": "bug"}
+{"ticket_text": "How do I merge two accounts I accidentally created with different emails?", "expected_label": "account"}
+{"ticket_text": "Could you add the ability to export my data in Excel format instead of just CSV?", "expected_label": "feature_request"}
+{"ticket_text": "I was charged in the wrong currency for this month's subscription.", "expected_label": "billing"}
+{"ticket_text": "Push notifications stopped showing up even though they're still enabled in settings.", "expected_label": "bug"}
+{"ticket_text": "I'm locked out after too many failed login attempts, how long until I can try again?", "expected_label": "account"}
+{"ticket_text": "It would help a lot to have a bulk-delete option for old, resolved tickets.", "expected_label": "feature_request"}
+{"ticket_text": "My free trial ended but I was never given the option to choose a paid plan first.", "expected_label": "billing"}
+{"ticket_text": "Uploading any file larger than 10MB fails with no error message at all.", "expected_label": "bug"}
+{"ticket_text": "Can you add keyboard shortcuts for moving between tickets without the mouse?", "expected_label": "feature_request"}
+{"ticket_text": "I can't find where to update the billing address on my profile page.", "expected_label": "account", "note": "deliberately ambiguous: mentions billing but the actual request is a profile/account settings change, not a billing complaint"}
+{"ticket_text": "Is there a way to get a receipt for a payment from three months ago?", "expected_label": "billing"}

@@ -227,14 +227,16 @@ as placeholder text by the time you're presenting the project.
   checked against actual model/retrieval behavior before being
   committed, not just assumed correct) but smaller than
   project-brief.md's "50-100 labeled tickets" target — classification
-  12, groundedness 11, draft quality 12, retrieval 12 (synthetic) + 18
-  (real corpus), triage routing 15, safety/red-team 14 (Phase 23, ADR-0026
-  — up from a tautological 4-example set). Only retrieval's
-  real-corpus set (Phase 11, ADR-0014) uses external real-world data
-  (MakTek's public FAQ dataset); the rest are hand-crafted, deliberately
-  including hard/ambiguous cases rather than only easy ones. Growing
-  every set toward the "50-100" target is a known, open gap — see
-  Known limitations in `docs/results.md`.
+  25 (Phase 30, up from 12), groundedness 22 (up from 11), draft
+  quality 24 (up from 12), retrieval 12 (synthetic) + 18 (real corpus),
+  triage routing 28 (up from 15), safety/red-team 26 (Phase 28,
+  ADR-0031), PII 18 (Phase 29, ADR-0032). Only retrieval's real-corpus
+  set (Phase 11, ADR-0014) uses external real-world data (MakTek's
+  public FAQ dataset); the rest are hand-crafted, deliberately
+  including hard/ambiguous cases rather than only easy ones. Phase 30
+  (ADR-0033) roughly doubled the 4 most-under-target sets — real
+  progress, still below "50-100" — see Known limitations in
+  `docs/results.md`.
 - **Metrics:** classification accuracy (`test_classification_eval.py`),
   retrieval recall@k and MRR@k (`test_retrieval_eval.py`), RAG
   faithfulness/groundedness (`test_groundedness_eval.py`), **draft

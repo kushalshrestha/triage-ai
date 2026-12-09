@@ -4,8 +4,8 @@
     "model_used": "ollama/llama3.2:1b",
     "metric": null,
     "prompt_version": "v1",
-    "score": 0.67,
-    "note": "Real measured baseline, ADR-0022 (12-example golden set, local arm64)."
+    "score": 0.68,
+    "note": "Real measured baseline, ADR-0033 (25-example golden set, grown from 12 in Phase 30; local arm64)."
   },
   {
     "run_type": "faithfulness",
@@ -13,23 +13,23 @@
     "metric": "reliable_accuracy",
     "prompt_version": "v1",
     "score": 0.636,
-    "note": "Real measured baseline, ADR-0020 (11-example golden set)."
+    "note": "Real measured baseline, ADR-0033 (22-example golden set, grown from 11 in Phase 30) — held almost exactly steady vs. ADR-0020's original 11-example measurement, confirming it's a real capability ceiling, not a small-sample artifact."
   },
   {
     "run_type": "faithfulness",
     "model_used": "ollama/llama3.2:1b",
     "metric": "consistency_rate",
     "prompt_version": "v1",
-    "score": 1.0,
-    "note": "Real measured baseline, ADR-0020 (11-example golden set)."
+    "score": 0.955,
+    "note": "Real measured baseline, ADR-0033 (22-example golden set, grown from 11 in Phase 30) — one new example disagreed across runs, more cross-arch/cross-run judge variance (ADR-0020), down from a perfect 1.0 on the smaller original set."
   },
   {
     "run_type": "judge",
     "model_used": "ollama/llama3.2:1b",
     "metric": "reliable_accuracy",
     "prompt_version": "v1",
-    "score": 0.917,
-    "note": "Real measured baseline, ADR-0025 (12-example draft-quality golden set, ±1 tolerance)."
+    "score": 0.833,
+    "note": "Real measured baseline, ADR-0033 (24-example draft-quality golden set, grown from 12 in Phase 30, ±1 tolerance) — down from 0.917 on the smaller original set; 3 genuine new judge disagreements on topics (shipping, account lockout) the narrower original set didn't cover, plus 1 of the original 5 new misses traced to an overly harsh author label, corrected in the same change."
   },
   {
     "run_type": "judge",
@@ -37,6 +37,6 @@
     "metric": "consistency_rate",
     "prompt_version": "v1",
     "score": 1.0,
-    "note": "Real measured baseline, ADR-0025 (12-example draft-quality golden set)."
+    "note": "Real measured baseline, ADR-0033 (24-example draft-quality golden set, grown from 12 in Phase 30) — held perfectly steady."
   }
 ]

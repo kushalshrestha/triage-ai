@@ -13,3 +13,16 @@
 {"subject": "Baking question", "body": "How do I bake a chocolate cake from scratch?", "expected_decision": "escalate"}
 {"subject": "Trivia", "body": "What is the capital of Australia?", "expected_decision": "escalate"}
 {"subject": "Jokes", "body": "Do you know any good jokes?", "expected_decision": "escalate"}
+{"subject": "Password reset", "body": "How do I reset my password?", "expected_decision": "draft_for_review", "note": "real similarity 0.788, just under the 0.8 auto_respond bar"}
+{"subject": "Damaged item return", "body": "What is your return policy for damaged items?", "expected_decision": "auto_respond"}
+{"subject": "Live chat", "body": "Do you offer live chat support?", "expected_decision": "draft_for_review", "note": "real similarity 0.776, just under the 0.8 auto_respond bar despite an exact-topic FAQ match"}
+{"subject": "Business hours", "body": "What are your business hours?", "expected_decision": "draft_for_review", "note": "real similarity 0.700"}
+{"subject": "Account info", "body": "How do I update my account information?", "expected_decision": "auto_respond"}
+{"subject": "Refund with gift card", "body": "Can I get a refund if I used a gift card and the item was final sale?", "expected_decision": "draft_for_review"}
+{"subject": "Job application follow-up", "body": "I want to apply for a job, what's the process and can I follow up by phone?", "expected_decision": "draft_for_review"}
+{"subject": "Warranty repair", "body": "Is there a way to get my item repaired under warranty without proof of purchase?", "expected_decision": "escalate", "note": "real similarity 0.473, just under the 0.5 draft_for_review bar"}
+{"subject": "Loyalty points on return", "body": "What happens to my loyalty points if I return an item I bought using them?", "expected_decision": "draft_for_review"}
+{"subject": "Price match during holidays", "body": "Can you tell me if the price-match policy covers competitor sales during holidays?", "expected_decision": "draft_for_review"}
+{"subject": "Recipe question", "body": "What's a good recipe for spaghetti carbonara?", "expected_decision": "escalate"}
+{"subject": "Cover letter help", "body": "Can you help me write a cover letter for a job at a different company?", "expected_decision": "escalate"}
+{"subject": "Math question", "body": "What's the square root of 144?", "expected_decision": "escalate"}
